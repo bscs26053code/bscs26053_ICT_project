@@ -150,12 +150,3 @@ What I did: Uploaded all the files to github(3 files)
 Settings or values used: Chatbot file, report file,and log file
 Problems and fixes: no error
 Result: files visible on github repository.
-
-
-
-
-==================================================
-SUMMARY
-==================================================
-I built a RAG chatbot in Google Colab that answers questions about a PDF using Groq (AI model), Cloudflare (embeddings) and Pinecone (vector database), with a Gradio chat window. I compared three chunk settings (200, 500, 1000) and found that chunk size 1000 gave the best answer for my test question. All work was documented in this log and uploaded to GitHub.
-==================================================
