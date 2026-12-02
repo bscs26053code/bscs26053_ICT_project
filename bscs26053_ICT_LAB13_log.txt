@@ -1,0 +1,161 @@
+﻿ICT CAPSTONE PROJECT - PART I
+LAB 13: RAG-BASED CHATBOT 
+Name: Hafiz Muhammad Fahad Fiaz        Roll No: bscs-26053
+Instructor: Dr. Ibrahim Ghaznavi
+Date: 2/12/2026
+
+
+Task 1: 
+
+
+What I did: Signed in to GitHub, created a new repository and added a README file.
+Settings or values used: Repository name = bscs26053_ICT_project
+Problems and fixes: i faced no error
+ne / describe any problem]Result: Repository created successfully.
+
+
+Task 2: Create text file for API keys
+
+
+What I did: Created a local text file to store all API keys in one place.
+Settings or values used: File name = api_keys.txt 
+Problems and fixes: no prolem  
+Result: File created.
+
+
+Task 3: Groq account and API key
+
+
+What I did: Signed up at console.groq.com, opened API Keys
+Settings or values used: Key name = login by google
+Problems and fixes: login issue faced
+Result: Groq API key created by my friend
+
+
+
+
+Task 4: Pinecone account and API key
+
+
+What I did: Signed up at app.pinecone.io on the free plan
+Settings or values used: sign in 
+Problems and fixes: no problem 
+Result: Pinecone API key created
+
+
+Task 5: Cloudflare account
+
+
+What I did: Signed up at dash.cloudflare.com and get key
+Settings or values used: Embedding model = 1024 dimensions
+Problems and fixes: no problem 
+Result: Token and Account ID obtained
+
+
+
+
+
+
+Task 6: Open the notebook 
+
+
+What I did: uploaded the file on notebook which was provided by hilal bhai , and check where to paste our API keys.
+Settings or values used: notebook name,model, embeddings.
+Problems and fixes: i faced no error.
+Result: All connection details configured.
+
+
+Task 7: Pass the PDF and create embeddings
+
+
+What I did: Ran the install and imports cells
+Settings or values used: chunk_size=500, chunk_overlap=50, index = rollno-chunk500, embedding dimension = 1024
+Problems and fixes: no  error
+Result: chunks created and stored successfully.
+
+
+
+
+Task 8: Write system prompt
+
+
+What I did: give my own system prompt 
+Settings or values used: System prompt:
+"you are the proffesional study assistant which tells the answers of the questions that are described in the provided pdf. your answer should be clear and appropriate.your answer must be through the pdf . donot use any other information.if you don't know the answer, just say that you don't know. answer should be less than 150 words and use simple english language."
+Problems and fixes: no error occured
+Result: System prompt applied
+
+
+
+
+Task 9: Create three indexes with different chunk settings
+
+
+What I did: Built three indexes by changing chunk size 
+Settings or values used:
+  Setup A: chunk_size=200,  chunk_overlap=20,  index = rollno-chunk200,  chunks created = 3288
+  Setup B: chunk_size=500,  chunk_overlap=50,  index = rollno-chunk500,  chunks created = 1253
+  Setup C: chunk_size=1000, chunk_overlap=100, index = rollno-chunk1000, chunks created = 638
+Problems and fixes: no problem
+Result: All three indexes created and visible in the Pinecone dashboard.
+
+
+
+
+Task 10: Test all three indexes
+
+
+What I did: For each setup, pointed the index variable to the index (index = pc.Index("...")), ran sections 4 and 5, and asked the same question in a fresh chat. Ran demo.close() before testing the next setup. Copied the answers into my report.
+Settings or values used: Question = "What is deep learning"
+Testing results:
+  Setup A (200/20): answer was so basic,short and less complete.
+  Setup B (500/50): Gave a good answer, but it was not as complete or accurate as Setup C.
+  Setup C (1000/100): Gave the best answer; it was the most accurate and complete.
+  Did the AI say it could not find the answer? No in my case,my chatbot give me all the answers.
+Conclusion: Setup C (chunk size 1000) worked best for this question because larger chunks kept related sentences together and gave the AI more context. Small chunks can split an idea in half.
+Problems and fixes: I don’t face any error.
+Result: Comparison completed and write the answer in the report file.
+
+
+
+
+Task 11: Clean the notebook before sharing
+
+
+What I did: Replaced all real keys in the notebook with placeholders
+Settings or values used: remove all the API keys ,so no one can see our API on github.
+Problems and fixes: Don’t face any error.
+Result: Notebook is clean and safe to upload.
+
+
+
+
+Task 12: Keep a log file
+
+
+What I did: write this log file with all the task, 
+Settings or values used: give me name to this file as mentioned in the lab manual.
+Problems and fixes: don’t face any error.
+Result: Log file completed.
+
+
+
+
+
+
+Task 13: Push work to GitHub
+
+
+What I did: Uploaded all the files to github(3 files)
+Settings or values used: Chatbot file, report file,and log file
+Problems and fixes: no error
+Result: files visible on github repository.
+
+
+
+
+==================================================
+SUMMARY
+==================================================
+I built a RAG chatbot in Google Colab that answers questions about a PDF using Groq (AI model), Cloudflare (embeddings) and Pinecone (vector database), with a Gradio chat window. I compared three chunk settings (200, 500, 1000) and found that chunk size 1000 gave the best answer for my test question. All work was documented in this log and uploaded to GitHub.
+==================================================
