@@ -241,3 +241,33 @@ Task 13  Pushed to GitHub
  Ran git status and checked that .env and .venv were NOT in the list.
 Ran all the commit commands.
 Attached the repo link.
+
+
+
+
+LAB 15
+
+
+
+
+Task 1-2: Open project
+Opened the folder as the workspace in Antigravity. Started the backend with uvicorn main:app --reload and opened the link to see the starting page. Wrote a prompt asking Antigravity to design a clean, creative frontend with separate index.html, style.css and script.js files, and to change no backend file.
+
+
+Task 3: Review before accepting
+Read the plan and the changes before accepting. Rejected any change outside public/. Opened the three files and checked that index.html has no CSS or JavaScript inside it.
+
+
+Task 4: Improve it
+Asked Antigravity for changes one at a time
+changed the title text in index.html, changed the main colour in style.css, changed the font size in style.cs
+Opened the link and refreshed it 
+The page showed my design and the chatbot answered correctly.
+Ran different commands to check the repo and its status and push all the changes.
+Checked on GitHub that public/ has my three files and that main.py and requirements.txt are in the main folder.
+Signed up on vercel.com with .Imported the repo . Added five environment variables and all API keys.then Deploy it.
+Live link: https://bscs26053-ict-project-black-out3.vercel.app/
+
+
+Task :
+Opened the live link and asked a question. Then asked a follow-up question to test memory.
